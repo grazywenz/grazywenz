@@ -17,13 +17,8 @@
   # 
 
 </div>
-<h3 align="left"> Connect with me! </h3> 
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white&color=000)](https://www.instagram.com/grazywenzz/)
-
-
 
 <h3 align="left"> My Stack </h3>  
 
-[![My Skills](https://skillicons.dev/icons?i=java,cpp,arch,git,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,py,linux,arch,git,github)](https://skillicons.dev)
 
